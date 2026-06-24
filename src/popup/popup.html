@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LinkedIn BS Filter</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header>
+      <h1>BS Filter</h1>
+      <label class="switch">
+        <input id="enabled" type="checkbox">
+        <span>Enabled</span>
+      </label>
+    </header>
+
+    <main>
+      <section>
+        <label>
+          Strictness
+          <select id="strictness">
+            <option value="relaxed">Relaxed</option>
+            <option value="balanced">Balanced</option>
+            <option value="strict">Strict</option>
+          </select>
+        </label>
+        <label>
+          Render mode
+          <select id="renderMode">
+            <option value="compact">Compact</option>
+            <option value="dim">Dim</option>
+            <option value="silent">Silent for scoring</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="checks">
+        <label><input id="hideAds" type="checkbox"> Ads and promoted</label>
+        <label><input id="hideSuggested" type="checkbox"> Suggested and recommended</label>
+        <label><input id="hideIndirectActivity" type="checkbox"> Indirect activity posts</label>
+        <label><input id="hideEngagementBait" type="checkbox"> Engagement bait</label>
+        <label><input id="hideLeadGeneration" type="checkbox"> Lead generation</label>
+        <label><input id="hideMotivational" type="checkbox"> Motivational and quotes</label>
+        <label><input id="hideAiSlop" type="checkbox"> Generic AI content</label>
+        <label><input id="hideSelfPromotion" type="checkbox"> Self-promotion</label>
+        <label><input id="protectProfessionalContent" type="checkbox"> Protect substantive posts</label>
+        <label><input id="debug" type="checkbox"> Debug mode</label>
+      </section>
+
+      <section>
+        <button id="forceScan" type="button">Force scan</button>
+        <pre id="status">Loading...</pre>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
